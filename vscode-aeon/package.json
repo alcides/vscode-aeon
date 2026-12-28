@@ -401,7 +401,7 @@
     "@vscode-elements/elements": "^2.0.0",
     "@vscode/codicons": "^0.0.41",
     "dotenv": "^17.0.1",
-    "semver": "^7.6.0",
+    "semver": "^7.8.6",
     "vscode-languageclient": "^10.1.0",
     "yarn": "^1.22.22"
   },
